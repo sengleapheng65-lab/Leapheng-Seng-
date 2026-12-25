@@ -7,6 +7,54 @@ const navbarToggle = document.getElementById("mobile-menu");
 const navbarMenu = document.getElementById("navbar_menu");
 const themeToggle = document.getElementById("theme-toggle");
 const typingName = document.getElementById("typing-name");
+const photoLightbox = document.getElementById("photo-lightbox");
+const photoLightboxImage = document.getElementById("photo-lightbox-image");
+const photoLightboxClose = document.getElementById("photo-lightbox-close");
+
+/* ===================================
+   PHOTOGRAPHY LIGHTBOX
+=================================== */
+
+if (photoLightbox && photoLightboxImage && photoLightboxClose) {
+  const photoTriggers = document.querySelectorAll(".photo-card-trigger");
+
+  const closePhotoLightbox = () => {
+    photoLightbox.hidden = true;
+    document.body.classList.remove("menu-open");
+    photoLightboxImage.src = "";
+    photoLightboxImage.alt = "";
+  };
+
+  photoTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const image = trigger.querySelector("img");
+
+      if (!image) {
+        return;
+      }
+
+      photoLightboxImage.src = image.src;
+      photoLightboxImage.alt = image.alt;
+      photoLightbox.hidden = false;
+      document.body.classList.add("menu-open");
+      photoLightboxClose.focus();
+    });
+  });
+
+  photoLightboxClose.addEventListener("click", closePhotoLightbox);
+
+  photoLightbox.addEventListener("click", (event) => {
+    if (event.target === photoLightbox) {
+      closePhotoLightbox();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !photoLightbox.hidden) {
+      closePhotoLightbox();
+    }
+  });
+}
 
 /* ===================================
    MOBILE MENU

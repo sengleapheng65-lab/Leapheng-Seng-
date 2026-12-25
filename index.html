@@ -574,6 +574,131 @@
               </p>
             </div>
           </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">
+              <i data-lucide="music-2" aria-hidden="true">♫</i>
+            </div>
+            <div>
+              <h3>Playing Guitar</h3>
+              <p>
+                Enjoying music, learning songs, and practicing guitar in my
+                free time.
+              </p>
+            </div>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">
+              <i data-lucide="gamepad-2" aria-hidden="true">▣</i>
+            </div>
+            <div>
+              <h3>Gaming</h3>
+              <p>
+                Enjoying games to relax and explore interactive design and
+                experiences.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="photo-gallery" aria-labelledby="photo-gallery-title">
+          <div class="photo-gallery-heading">
+            <p class="section-label">Selected Frames</p>
+            <h3 id="photo-gallery-title">Photography</h3>
+          </div>
+
+          <div class="photo-gallery-grid">
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/photo-temple.jpg"
+                  alt="Detailed temple sculpture and colorful fabric decoration"
+                  loading="lazy"
+                />
+                <span class="photo-country">Cambodia</span>
+              </button>
+              <figcaption>
+                <strong>Temple details</strong>
+                <span>Phnom Penh City</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/photo-bay.jpg"
+                  alt="Sailboat and marina on a bright blue bay"
+                  loading="lazy"
+                />
+                <span class="photo-country">United States</span>
+              </button>
+              <figcaption>
+                <strong>Bay and marina</strong>
+                <span>San Francisco City</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/photo-texture.jpg"
+                  alt="Wooden structure and green plants beside a tree"
+                  loading="lazy"
+                />
+                <span class="photo-country">United States</span>
+              </button>
+              <figcaption>
+                <strong>Textures in nature</strong>
+                <span>San Joaquin Delta College, Stockton</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/SF.jpg"
+                  alt="San Francisco skyline across the bay"
+                  loading="lazy"
+                />
+                <span class="photo-country">United States</span>
+              </button>
+              <figcaption>
+                <strong>San Francisco skyline</strong>
+                <span>When I First Came to the US · San Francisco</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/WhenIfirstcametoUS.JPG"
+                  alt="Warmly lit desk and lamp in a room"
+                  loading="lazy"
+                />
+                <span class="photo-country">United States</span>
+              </button>
+              <figcaption>
+                <strong>A quiet moment at home</strong>
+                <span>My first room in the US</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <button class="photo-card-trigger" type="button">
+                <img
+                  src="./Photo asset/golden bridge.JPG"
+                  alt="Golden Gate Bridge in San Francisco"
+                  loading="lazy"
+                />
+                <span class="photo-country">United States</span>
+              </button>
+              <figcaption>
+                <strong>Golden Gate Bridge</strong>
+                <span>San Francisco City</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -589,10 +714,7 @@
         <div class="project-grid">
           <article class="project-card dontrey-project-card">
             <div class="project-icon dontrey-icon">
-              <img
-                src="./Photo asset/dontrey-icon.png"
-                alt="Dontrey app icon"
-              />
+              <img src="./Photo asset/dontrey-icon.png" alt="dontrey logo" />
             </div>
 
             <div class="project-meta">
@@ -727,7 +849,7 @@
             </ul>
           </article>
 
-          <article class="project-card cookly-project-card">
+          <article class="project-card">
             <div
               class="project-icon cookly-icon"
               role="img"
@@ -1061,7 +1183,6 @@
           <a href="#top">Home</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
-          <a href="#interests">Interests</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </div>
@@ -1072,6 +1193,18 @@
         <p>Built with HTML, CSS, and JavaScript.</p>
       </div>
     </footer>
+
+    <div class="photo-lightbox" id="photo-lightbox" hidden>
+      <button
+        class="photo-lightbox-close"
+        id="photo-lightbox-close"
+        type="button"
+        aria-label="Close enlarged photo"
+      >
+        ×
+      </button>
+      <img id="photo-lightbox-image" src="" alt="" />
+    </div>
 
     <!-- GoatCounter visitor tracking -->
     <script
