@@ -72,21 +72,6 @@
     box-shadow 0.3s ease;
 }
 
-.project-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 95px;
-  height: 95px;
-  background: radial-gradient(
-    circle at top right,
-    rgba(255, 32, 32, 0.18),
-    transparent 70%
-  );
-  pointer-events: none;
-}
-
 .project-card:hover {
   border-color: var(--accent);
   transform: translateY(-10px);
@@ -136,6 +121,54 @@
   object-fit: contain;
 }
 
+.esp32-project-card {
+  padding-top: 0;
+  border-color: color-mix(in srgb, #1f5c42 45%, var(--border));
+}
+
+.esp32-project-card:hover {
+  border-color: #1f5c42;
+}
+
+.esp32-project-image {
+  position: relative;
+  width: calc(100% + 60px);
+  height: 185px;
+  margin: 0 -30px 27px;
+  overflow: hidden;
+  background: #1f5c42;
+}
+
+.esp32-project-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, 0.68));
+  pointer-events: none;
+}
+
+.esp32-project-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.esp32-project-image span {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  z-index: 1;
+  padding: 6px 10px;
+  color: #fff;
+  background: #1f5c42;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
 .et-wallet-logo {
   width: 80px;
   height: 80px;
@@ -145,6 +178,62 @@
   width: 80px;
   height: 80px;
   padding: 13px;
+}
+
+.cookly-icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  padding: 10px;
+  background: var(--surface);
+  border-color: var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.cookly-pan {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: #1f5c42;
+  border-radius: 50%;
+}
+
+.cookly-pan::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: 4px;
+  width: 8px;
+  height: 27px;
+  background: #1f5c42;
+  border-radius: 10px;
+  transform: rotate(38deg);
+  transform-origin: bottom center;
+}
+
+.cookly-egg {
+  position: relative;
+  z-index: 1;
+  width: 36px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 58% 42% 55% 45% / 45% 58% 42% 55%;
+  transform: rotate(-10deg);
+}
+
+.cookly-egg::after {
+  content: "";
+  width: 13px;
+  height: 13px;
+  background: #f5b914;
+  border-radius: 50%;
+  transform: rotate(10deg);
 }
 
 .project-meta {
@@ -289,5 +378,11 @@
 
   .project-card {
     padding: 24px 22px;
+  }
+
+  .esp32-project-image {
+    width: calc(100% + 44px);
+    margin-right: -22px;
+    margin-left: -22px;
   }
 }
