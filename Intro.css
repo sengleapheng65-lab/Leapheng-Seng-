@@ -175,6 +175,14 @@
     filter 0.3s ease;
 }
 
+.block .devicon-github-original {
+  color: var(--text);
+  font-size: 24px;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
 .block:hover {
   border-color: var(--accent);
   background-color: var(--accent);
@@ -186,6 +194,11 @@
 .block:hover img {
   transform: scale(1.1);
   filter: brightness(0) invert(1);
+}
+
+.block:hover .devicon-github-original {
+  color: #fff;
+  transform: scale(1.1);
 }
 
 /* ===================================
